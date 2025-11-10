@@ -37,3 +37,5 @@ let myElement = document.getElementById("myElement");
 console.log(myElement);
 
 myElement.textContent="I changed the text from JS!";
+
+//This is coment in my app Is on Pallavi Branch
